@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>climita</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+  <main class="contenedor">
+    <h1 class="titulo">wiki de climas</h1>
+
+    <form id="formulario-busqueda" class="formulario">
+      <input type="text" id="entrada-ciudad" placeholder="Busca una ciudad" autocomplete="off">
+      <button type="submit" id="boton-buscar">Buscar en la wiki</button>
+      <button type="button" class="boton-unidad" data-unidad="celsius">°C</button>
+      <button type="button" class="boton-unidad" data-unidad="fahrenheit">°F</button>
+    </form>
+
+    <p id="mensaje" class="mensaje" hidden></p>
+
+    <div class="contenido">
+      <section class="columna">
+        <div id="lista-ciudades" class="tarjeta" hidden></div>
+        <div id="tarjeta-clima" class="tarjeta" hidden></div>
+      </section>
+
+      <section class="tarjeta">
+        <h2>Historial</h2>
+        <ul id="lista-historial"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
