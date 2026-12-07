@@ -1,5 +1,6 @@
 export const URL_GEOCODIFICACION = 'https://geocoding-api.open-meteo.com/v1/search';
 export const URL_PRONOSTICO = 'https://api.open-meteo.com/v1/forecast';
+export const VARIABLES_CLIMA_ACTUAL = 'temperature_2m,weather_code,wind_speed_10m,is_day';
 
 export const MINIMO_CARACTERES = 2;
 export const MAXIMO_HISTORIAL = 5;
