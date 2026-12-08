@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    background: linear-gradient(135deg, #e3eefa, #ebe6f5);
+    color: #2f3a4d;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: auto;
+}
+
+.titulo {
+    color: #34527a;
+    margin-bottom: 20px;
+}
+
+/* Búsqueda */
+.formulario {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.formulario input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    font: inherit;
+    border: 1px solid #c5d3e6;
+    border-radius: 10px;
+}
+
+button {
+    padding: 12px 18px;
+    font: inherit;
+    color: #4a7bc0;
+    background: white;
+    border: 1px solid #4a7bc0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#boton-buscar,
+.boton-unidad.activo {
+    color: white;
+    background: #4a7bc0;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Mensajes */
+.mensaje {
+    padding: 12px;
+    margin-bottom: 15px;
+    color: #9b2c2c;
+    background: #fde8e8;
+    border-radius: 10px;
+}
+
+.mensaje.informacion {
+    color: #34527a;
+    background: #dbe8f8;
+}
+
+/* Tarjetas */
+.contenido {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.columna {
+    display: grid;
+    gap: 20px;
+}
+
+.tarjeta {
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #c9d4e3;
+}
+
+.region {
+    color: #6b778a;
+}
+
+.temperatura {
+    margin: 10px 0;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.dato {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-top: 1px solid #e1e8f0;
+}
+
+.estado-dia {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Tema según sea de día o de noche en la ciudad */
+.dia {
+    background: #fff1c9;
+}
+
+.noche {
+    color: white;
+    background: #2b3a67;
+}
+
+.noche .region {
+    color: #c5d0ee;
+}
+
+.noche .dato {
+    border-color: #4a5b8c;
+}
+
+/* Lista de resultados e historial */
+.opcion-ciudad,
+.ciudad-historial {
+    width: 100%;
+    padding: 8px 0;
+    color: #34527a;
+    text-align: left;
+    background: none;
+    border: none;
+}
+
+.opcion-ciudad span {
+    display: block;
+    color: #6b778a;
+}
+
+#lista-historial {
+    list-style: none;
+}
+
+.item-historial {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-top: 1px solid #e1e8f0;
+}
+
+.boton-eliminar {
+    padding: 5px 10px;
+    color: #b94a48;
+    border-color: #b94a48;
+}
+
+/* Tablet */
+@media (max-width: 700px) {
+    .contenido {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Celular */
+@media (max-width: 500px) {
+    .formulario {
+        flex-wrap: wrap;
+    }
+
+    .formulario input {
+        flex: 1 1 100%;
+    }
+
+    #boton-buscar {
+        flex: 1;
+    }
+
+    .temperatura {
+        font-size: 40px;
+    }
+}
