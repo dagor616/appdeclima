@@ -4,13 +4,13 @@ import { pedirPronostico } from '../api/clima.js';
 
 export async function buscarCiudades(nombre) {
     const resultados = await pedirCiudades(nombre.trim());
-    return resultados.map((r) => ({
-        id: r.id,
-        nombre: r.name,
-        region: r.admin1,
-        pais: r.country,
-        latitud: r.latitude,
-        longitud: r.longitude,
+    return resultados.map((resultado) => ({
+        id: resultado.id,
+        nombre: resultado.name,
+        region: resultado.admin1,
+        pais: resultado.country,
+        latitud: resultado.latitude,
+        longitud: resultado.longitude,
     }));
 }
 
