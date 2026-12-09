@@ -18,9 +18,9 @@ function guardarJSON(clave, valor) {
     }
 }
 
-const esCiudadValida = (c) =>
-    c && c.id != null && typeof c.nombre === 'string' &&
-    Number.isFinite(c.latitud) && Number.isFinite(c.longitud);
+const esCiudadValida = (ciudad) =>
+    ciudad && ciudad.id != null && typeof ciudad.nombre === 'string' &&
+    Number.isFinite(ciudad.latitud) && Number.isFinite(ciudad.longitud);
 
 export function obtenerHistorial() {
     const datos = leerJSON(CLAVE_HISTORIAL, []);
@@ -29,14 +29,14 @@ export function obtenerHistorial() {
 
 export function agregarAlHistorial(ciudad) {
     // Se quita si ya estaba y se pone de primera, así no hay duplicados
-    const resto = obtenerHistorial().filter((c) => String(c.id) !== String(ciudad.id));
+    const resto = obtenerHistorial().filter((ciudadGuardada) => String(ciudadGuardada.id) !== String(ciudad.id));
     const lista = [ciudad, ...resto].slice(0, MAXIMO_HISTORIAL);
     guardarJSON(CLAVE_HISTORIAL, lista);
     return lista;
 }
 
 export function eliminarDelHistorial(id) {
-    const lista = obtenerHistorial().filter((c) => String(c.id) !== String(id));
+    const lista = obtenerHistorial().filter((ciudad) => String(ciudad.id) !== String(id));
     guardarJSON(CLAVE_HISTORIAL, lista);
     return lista;
 }
