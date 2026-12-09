@@ -35,7 +35,7 @@ body {
     padding: 12px;
     font: inherit;
     border: 1px solid #c5d3e6;
-    border-radius: 10px;
+    border-radius: 5px;
 }
 
 button {
@@ -50,7 +50,7 @@ button {
 
 #boton-buscar,
 .boton-unidad.activo {
-    color: white;
+    color: rgb(86, 32, 32);
     background: #4a7bc0;
 }
 
@@ -89,7 +89,7 @@ button:disabled {
 .tarjeta {
     padding: 20px;
     background: white;
-    border-radius: 15px;
+    border-radius: 5px;
     box-shadow: 0 3px 12px #c9d4e3;
 }
 
